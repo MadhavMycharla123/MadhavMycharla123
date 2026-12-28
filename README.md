@@ -2,7 +2,7 @@
 
 **SOC Analyst L1 candidate · Visakhapatnam, India**
 
-[TryHackMe](https://tryhackme.com/p/officialmadhav5) · [LinkedIn](https://www.linkedin.com/in/madhavkumar-mycharla/) · [Portfolio](https://madhavkumar.qzz.io)
+[TryHackMe](https://tryhackme.com/p/MadhavMycharla) · [LinkedIn](https://www.linkedin.com/in/madhavkumar-mycharla/) · [Portfolio](https://madhavkumar.qzz.io)
 
 I build tools that help people spot suspicious websites and decide which security findings to address first. I’m looking for a junior security operations role focused on alert triage and log analysis.
 
